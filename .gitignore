@@ -1,0 +1,5 @@
+# Local participant responses and analysis exports
+*.response.json
+responses/
+analysis-output/
+
